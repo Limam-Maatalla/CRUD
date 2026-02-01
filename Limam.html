@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Limam.web</title>
+    <link rel="stylesheet" href="Limam.css">
+    
+</head>
+<body>
+
+
+        <div class="crud">
+        <div class="heads">
+        <h1>crud</h1>
+        <p>Poduct Management System</p>
+        </div>
+        <div class="inputs">
+        <input type="text" placeholder="title" id="title">
+        <div class="price">
+        <input onkeyup="getTotal()" type="number" placeholder="price" id="price">
+        <input onkeyup="getTotal()" type="number" placeholder="taxes" id="taxes">
+        <input onkeyup="getTotal()" type="number" placeholder="ads" id="ads">
+        <input onkeyup="getTotal()" type="number" placeholder="discount" id="discount">
+        <small id="total">454564</small>
+        </div>
+        <input onkeyup="profits()" type="number" placeholder="profit" id="profit">
+        <small id="pro">4445</small>
+            <!--
+            <br>
+<br>
+<small id="profite">4445</small>
+            -->
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="category" id="category">
+            <button id="submit">create</button>
+        </div>
+        <div class="outpots">
+         <div class="serchBlock">
+            <input onkeyup="SearchData(this.value)" type="text" placeholder="search" id="search">
+            <div class="btnSearch">
+                <button onclick="searchMood(this.id)" id="SerchTitle">Search By Title</button>
+                <button onclick="searchMood(this.id)" id="SerchCategory">Search By Category</button>
+            </div>
+         </div>   
+        </div>
+
+        <div id="deleteAll">
+
+        </div>
+        
+        <table class="table">
+            <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>total</th>
+            <th>category</th>
+            <th>profit</th>
+            <!--
+            <th>pert</th>
+            -->
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+        <tbody id="tbody">
+
+        </tbody>
+
+        </table>
+        <button onclick="tableToExcel()">Table To Excel</button>
+
+    </div>
+    <script src="table2excel.js"></script>
+    <script src="Limam.js"></script>
+</body>
+</html>
