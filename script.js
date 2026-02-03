@@ -59,14 +59,7 @@ function profits(i){
          pro.style.background = '#a00d02'
     }
 
-   /* if(profit.value != '')
-    {
-        let profites = (+profit.value - +total.innerHTML)
-        profite.innerHTML = profites
-        profite.style.background = '#040'
-        pro.classList.add('hide')  
-    }
-        */
+   
         }
     
 
